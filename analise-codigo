@@ -1,0 +1,12 @@
+function calcularDesconto(valor, tipoCliente) {
+  const descontosPorTipo = {
+    A: 0.1,
+    B: 0.05,
+    C: 0.02,
+  };
+
+  const percentual = descontosPorTipo[tipoCliente] ?? 0;
+  const desconto = valor * percentual + (valor > 1000 ? 50 : 0);
+
+  return valor - desconto;
+}
